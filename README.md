@@ -1,39 +1,32 @@
-# 벨폴 (Bellfall) 한국어 패치
+# 벨폴 (Bellfall) 한국어판
 
-눈 덮인 산사의 뜰 세 곳에서 파수꾼을 물리치고 종을 울려 태양을 되찾는 3D 검술 게임입니다. 한국어 패치는 본편과 전투 해설 페이지의 화면 문구를 바꿉니다. 원본의 코드 동작과 게임 규칙은 바꾸지 않았습니다.
+세 개의 종을 울려 태양을 되찾는 3D 검술 게임입니다. 눈 덮인 산사를 오르며 파수꾼을 물리치고, 종을 울려 다음 구역으로 가세요.
 
-- 원작: Tyler Nishida, [thats2easyyy/bellfall](https://github.com/thats2easyyy/bellfall)
-- 기준 커밋: `8dd5fa48c9a8dfceb8a64b40e9c25b61dd17305c`
-- 패치에는 3D 모델, 텍스처, 원본 오디오, 빌드된 게임이 들어 있지 않습니다. 원본 소스에 적용해서 본인의 환경에서 빌드하세요. 원본의 자산별 이용 조건은 원본 `LICENSE`와 `THIRD-PARTY-NOTICES.txt`를 확인하세요.
+## 바로 플레이
 
-## 설치와 실행
+- [저폴리 대체 모델판](https://sigco3111.github.io/bellfall-ko/) · 브라우저에서 바로 플레이
+- [검격 해부](https://sigco3111.github.io/bellfall-ko/4-Bellfall-technique.html) · 검술 동작별 재생 및 뼈대, 와이어프레임 보기
 
-Node.js 22.12 이상 및 Git이 필요합니다. 원본을 복제한 뒤 기준 커밋을 체크아웃하고, 압축 파일의 `bellfall-ko.patch`를 복제 폴더 밖에 둔 상태에서 다음 명령을 실행하세요.
+즉시 플레이판은 원본 Tripo 모델을 포함하지 않습니다. 캐릭터·검·종·건물·배경 오브젝트는 절차적으로 생성한 새로운 저폴리 모델이라 외형과 일부 애니메이션 자세가 원본과 다릅니다. 본편 규칙과 한국어 메뉴, 수련장, 전투, 축복, 검술 해설은 유지됩니다. 데스크톱 WebGL 2 지원 브라우저와 하드웨어 가속을 권장합니다.
 
-```sh
-git clone https://github.com/thats2easyyy/bellfall.git
-cd bellfall
-git checkout 8dd5fa48c9a8dfceb8a64b40e9c25b61dd17305c
-git apply --check ../bellfall-ko.patch
-git apply ../bellfall-ko.patch
-npm ci
-npm start
-```
+## 원본 그래픽으로 플레이
 
-브라우저에서 `http://127.0.0.1:43172/`를 여세요. WebGL 2와 하드웨어 가속을 지원하는 브라우저가 필요합니다. 전투 해설은 같은 서버의 `/Bellfall-technique.html`에서 열 수 있습니다. 빌드 후엔 `Bellfall.html`과 `Bellfall-technique.html`을 브라우저에서 직접 열 수도 있습니다. 공개 배포된 원작에서 들을 수 있는 ElevenLabs 녹음곡 4개는 원본 소스에 없으므로 소스 빌드에서는 실시간 연주가 재생됩니다.
+[한국어 패치 ZIP](./4-bellfall-ko-patch.zip)을 받아 설명서대로 원본 Git 체크아웃에 적용하면 원래 그래픽을 유지한 한국어판을 로컬에서 빌드할 수 있습니다. 패치에는 3D 모델, 텍스처, 원본 음원이나 빌드된 게임이 들어 있지 않습니다. 빌드에는 Node.js 22.12 이상과 Git이 필요합니다.
 
 ## 조작
 
 | 동작 | 키 |
 |---|---|
 | 이동, 달리기 | WASD, Shift |
-| 시점 돌리기 | 마우스 드래그 또는 방향키 |
+| 시점 | 마우스 드래그 또는 방향키 |
 | 연속 베기, 강공격 | J 또는 좌클릭, L (길게 눌러 충전) |
 | 방어, 회피 | K 또는 우클릭, Space |
 | 낙천격 또는 종 울리기 | E |
 | 음파 발사, 종울림 발동 | R, Q (게이지가 찼을 때) |
 | 조준 고정, 일시 정지 | F, Esc |
 
-처음이라면 메인 메뉴에서 **게임 방법 → 수련장 입장**을 선택하세요.
+처음이라면 **게임 방법 → 수련장 입장**을 선택하세요.
 
-게임 코드는 원작의 MIT 라이선스를 따릅니다. 패치에 포함된 한글 글꼴은 Noto Sans KR의 한글 부분집합이며 SIL OFL 1.1로 제공됩니다. 글꼴과 함께 해당 라이선스 전문이 적용됩니다.
+## 출처와 라이선스
+
+원작: Tyler Nishida, [thats2easyyy/bellfall](https://github.com/thats2easyyy/bellfall), 기준 커밋 `8dd5fa48c9a8dfceb8a64b40e9c25b61dd17305c`. 게임 코드는 원작의 MIT 라이선스를 따릅니다. 대체 모델 코드는 이 저장소의 `5-replacement-models.js`로 제공되며 MIT로 재사용할 수 있습니다. 기존 검술 동작은 Quaternius CC0 애니메이션을 원작에서 가공한 데이터를 사용합니다. 배경 텍스처와 악기 소리는 원작 저장소의 절차 생성 자료이며, ElevenLabs 녹음 4곡은 포함하지 않았습니다. 번들에 원작 MIT, Three.js, Noto Sans KR(SIL OFL) 등 관련 고지를 넣었습니다.
