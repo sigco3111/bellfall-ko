@@ -4,10 +4,10 @@
 
 ## 바로 플레이
 
-- [저폴리 대체 모델판](https://sigco3111.github.io/bellfall-ko/) · 브라우저에서 바로 플레이
-- [검격 해부](https://sigco3111.github.io/bellfall-ko/4-Bellfall-technique.html) · 검술 동작별 재생 및 뼈대, 와이어프레임 보기
+- [벨폴 한국어판](https://sigco3111.github.io/bellfall-ko/) · 브라우저에서 바로 플레이
+- [검격 해부](https://sigco3111.github.io/bellfall-ko/12-Bellfall-knight-technique.html) · 검술 동작별 재생 및 뼈대, 와이어프레임 보기
 
-즉시 플레이판은 원본 Tripo 모델을 포함하지 않습니다. 캐릭터·검·종·건물·배경 오브젝트는 절차적으로 생성한 새로운 저폴리 모델이라 외형과 일부 애니메이션 자세가 원본과 다릅니다. 본편 규칙과 한국어 메뉴, 수련장, 전투, 축복, 검술 해설은 유지됩니다. 데스크톱 WebGL 2 지원 브라우저와 하드웨어 가속을 권장합니다.
+즉시 플레이판은 원본 Tripo 모델을 포함하지 않습니다. 기사와 파수꾼의 갑옷, 검 모델을 교체했습니다. 최종 보스와 종, 건물, 배경은 기존 공개판의 저폴리 대체 모델 그대로입니다. 타격 판정과 타이밍은 바뀌지 않았습니다. 본편 규칙과 한국어 메뉴, 수련장, 전투, 축복, 검술 해설은 유지됩니다. 데스크톱 WebGL 2 지원 브라우저와 하드웨어 가속을 권장합니다.
 
 ## 원본 그래픽으로 플레이
 
@@ -29,4 +29,9 @@
 
 ## 출처와 라이선스
 
-원작: Tyler Nishida, [thats2easyyy/bellfall](https://github.com/thats2easyyy/bellfall), 기준 커밋 `8dd5fa48c9a8dfceb8a64b40e9c25b61dd17305c`. 게임 코드는 원작의 MIT 라이선스를 따릅니다. 대체 모델 코드는 이 저장소의 `5-replacement-models.js`로 제공되며 MIT로 재사용할 수 있습니다. 기존 검술 동작은 Quaternius CC0 애니메이션을 원작에서 가공한 데이터를 사용합니다. 배경 텍스처와 악기 소리는 원작 저장소의 절차 생성 자료이며, ElevenLabs 녹음 4곡은 포함하지 않았습니다. 번들에 원작 MIT, Three.js, Noto Sans KR(SIL OFL) 등 관련 고지를 넣었습니다.
+원작: Tyler Nishida, [thats2easyyy/bellfall](https://github.com/thats2easyyy/bellfall), 기준 커밋 `8dd5fa48c9a8dfceb8a64b40e9c25b61dd17305c`. 게임 코드는 원작의 MIT 라이선스를 따릅니다. 기존 저폴리 모델 코드는 이 저장소의 `5-replacement-models.js`에 남아 있습니다. 검술 동작은 원작에서도 사용한 Quaternius CC0 모션을 새 기사 리그에 맞춰 다시 가공했습니다. 배경 텍스처와 악기 소리는 원작 저장소의 절차 생성 자료이며, ElevenLabs 녹음 4곡은 포함하지 않았습니다. 번들에 원작 MIT, Three.js, Noto Sans KR(SIL OFL) 등 관련 고지를 넣었습니다.
+
+
+- 기사와 파수꾼 갑옷: Patch의 [anymove Knight](https://patch.gg/create/toolbox/assets/anymove:knight), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). AI로 생성한 모델과 재질을 한국어판 리그에 맞게 가공했습니다. 동작은 Quaternius CC0 자료를 새 리그에 맞춰 조정했습니다.
+- 검: Vairek의 [PBR Arming Sword](https://store.godotengine.org/asset/vairek/pbr-arming-sword/), CC0 1.0. 텍스처 크기와 손잡이 위치를 조정했습니다.
+- 별도 [에셋 고지](./13-THIRD-PARTY-NOTICES.txt). CC0 표기는 위 교체 자산과 명시된 동작 자료에만 해당하며 원작의 3D 모델이나 녹음 파일에 적용되지 않습니다.
